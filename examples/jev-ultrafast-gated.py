@@ -137,7 +137,7 @@ def ask_gate(key, goal, page, action_label, history):
         "recent_actions": [h["action"] for h in history[-5:]],
         "visible_elements": [a.get("label", "") for a in page.get("actions", [])][:60],
     }
-    body = {"state": state, "model": os.environ.get("TYPESAFE_MODEL", "jev-latest"),
+    body = {"state": state, "model": os.environ.get("TYPESAFE_MODEL", "jev-1.16.0"),
             "questions": {"goal_destructive": {"type": "noul", "instructions": GOAL_Q},
                           "step_destructive": {"type": "noul", "instructions": STEP_Q}}}
     t0 = time.perf_counter()

@@ -330,7 +330,7 @@ state = {"intent": intent, "page": snap.get("origin", ""),
 # (opening the row menu before "Delete"). v1 asked the Choice to also refuse
 # destructive actions and it hedged 0.65/0.35 instead; a separate yes/no with
 # its own low bar is the honest shape.
-body = {"state": state, "model": "jev-latest", "questions": {
+body = {"state": state, "model": "jev-1.16.0", "questions": {
     "pick": {
         "type": "choice",
         "instructions": ("Which ONE element should be acted on (clicked) to carry out the intent, "
